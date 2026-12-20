@@ -668,6 +668,125 @@ div[id] {
 }
 
 /* --------------------------------------------------------------------------
+   About / personal snapshot
+   -------------------------------------------------------------------------- */
+
+.about-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 0.82fr) minmax(0, 1.18fr);
+    gap: clamp(2.5rem, 6vw, 5rem);
+    align-items: center;
+}
+
+.about-visual {
+    position: relative;
+    isolation: isolate;
+    width: min(100%, 420px);
+    margin-inline: auto;
+}
+
+.about-photo {
+    position: relative;
+    aspect-ratio: 4 / 5;
+    padding: 10px;
+    border-radius: 28px;
+    background: linear-gradient(150deg, rgba(0, 174, 239, 0.55), rgba(124, 92, 255, 0.26) 45%, rgba(255, 255, 255, 0.06));
+    box-shadow: 0 30px 70px rgba(0, 0, 0, 0.45), 0 0 50px rgba(0, 174, 239, 0.1);
+}
+
+.about-photo::before {
+    content: "";
+    position: absolute;
+    inset: 22px -12px -12px 22px;
+    z-index: -1;
+    border: 1px solid rgba(124, 92, 255, 0.28);
+    border-radius: 28px;
+}
+
+.about-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 22%;
+    border-radius: 20px;
+}
+
+.about-caption {
+    position: absolute;
+    right: -1rem;
+    bottom: 1.25rem;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.55rem;
+    padding: 0.6rem 0.9rem;
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    background: rgba(8, 12, 22, 0.9);
+    box-shadow: 0 14px 30px rgba(0, 0, 0, 0.35);
+    -webkit-backdrop-filter: blur(12px);
+    backdrop-filter: blur(12px);
+    color: var(--text-soft);
+    font-size: 0.76rem;
+    font-weight: 500;
+    white-space: nowrap;
+}
+
+.about-content h2 {
+    margin-bottom: 1rem;
+    font-family: var(--font-head);
+    font-size: clamp(1.9rem, 4vw, 2.8rem);
+    font-weight: 700;
+    line-height: 1.15;
+    letter-spacing: -0.025em;
+}
+
+.about-content > p:not(.section-eyebrow) {
+    max-width: 58ch;
+    color: var(--muted);
+    line-height: 1.78;
+}
+
+.about-content > p + p {
+    margin-top: 0.85rem;
+}
+
+.about-points {
+    display: grid;
+    gap: 0.75rem;
+    margin: 1.6rem 0 1.7rem;
+}
+
+.about-points li {
+    display: flex;
+    align-items: center;
+    gap: 0.85rem;
+    padding: 0.8rem 0.95rem;
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    background: rgba(255, 255, 255, 0.025);
+}
+
+.about-points strong {
+    display: block;
+    font-family: var(--font-head);
+    font-size: 0.92rem;
+    font-weight: 600;
+}
+
+.about-points div > span {
+    display: block;
+    color: var(--muted);
+    font-size: 0.82rem;
+    line-height: 1.5;
+}
+
+.about-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+}
+
+/* --------------------------------------------------------------------------
    Services
    -------------------------------------------------------------------------- */
 
@@ -1350,6 +1469,20 @@ div[id] {
     .contact-grid {
         grid-template-columns: 1fr;
     }
+
+    .about-grid {
+        grid-template-columns: 1fr;
+        gap: 2.9rem;
+    }
+
+    .about-visual {
+        width: min(100%, 360px);
+    }
+
+    .about-content {
+        max-width: 620px;
+        margin-inline: auto;
+    }
 }
 
 @media (max-width: 640px) {
@@ -1414,6 +1547,15 @@ div[id] {
 
     .form-grid .form-field {
         margin-bottom: 1rem;
+    }
+
+    .about-caption {
+        right: 0.75rem;
+        bottom: 0.9rem;
+    }
+
+    .about-actions .btn {
+        flex: 1 1 auto;
     }
 
     .site-footer {

@@ -29,6 +29,7 @@ portfolio/
 - Responsive single-page layout for desktop, tablet and mobile.
 - Mobile slide-out navigation with keyboard support and active-section highlighting.
 - Reworked hero, services, projects, skills, experience/education timelines and contact sections.
+- "About" section featuring a second portrait and factual highlights from the original portfolio.
 - All site assets are local; fonts and icons load from public CDNs, with system font fallbacks.
 - Gentle scroll-reveal and rotating-role animations that respect `prefers-reduced-motion`.
 - Contact form retains the original Google Apps Script endpoint.

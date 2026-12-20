@@ -1,6 +1,6 @@
 # Muhammad Zubair — Portfolio
 
-Personal portfolio website of **Muhammad Zubair** — graphic designer, computer science student and IT instructor.
+Personal portfolio website of **Muhammad Zubair** — graphic designer, computer science student and IT instructor. The header uses the **MZ Solutions** logo and brand mark.
 
 This repository keeps each portfolio version in its own folder so older designs remain available to view and compare.
 
@@ -8,6 +8,7 @@ This repository keeps each portfolio version in its own folder so older designs 
 
 | Version | Status | Live link |
 |---|---|---|
+| **v2 — Responsive** | Current design | <https://muhdzubair2k4.github.io/portfolio/v2/> |
 | **v1 — Original** | Archived, original design preserved | <https://muhdzubair2k4.github.io/portfolio/v1/> |
 | **Original folder** | Untouched original files | <https://muhdzubair2k4.github.io/portfolio/HTML/> |
 
@@ -17,16 +18,35 @@ This repository keeps each portfolio version in its own folder so older designs 
 
 ```text
 portfolio/
-├── HTML/          # Original site, untouched
+├── HTML/          # Original site, kept untouched
 ├── v1/            # Archived copy of the original site (version 1)
+├── v2/            # Current responsive portfolio (version 2)
 └── README.md
 ```
+
+## Version 2 highlights
+
+- Responsive single-page layout for desktop, tablet and mobile.
+- Mobile slide-out navigation with keyboard support and active-section highlighting.
+- Reworked hero, services, projects, skills, experience/education timelines and contact sections.
+- All site assets are local; fonts and icons load from public CDNs, with system font fallbacks.
+- Gentle scroll-reveal and rotating-role animations that respect `prefers-reduced-motion`.
+- Contact form retains the original Google Apps Script endpoint.
+
+### Built with
+
+- HTML5
+- Modern CSS (custom properties, grid, `clamp()`, backdrop filters)
+- Vanilla JavaScript (no framework or build step)
+- Font Awesome icons, Google Fonts (Inter and Poppins)
 
 ## Versioning
 
 - Each new version of the site lives in its own `vN/` folder.
 - Older version folders are kept unchanged so they stay available as live archives.
-- Git history and version tags record what changed in each release.
+- Git history and version tags record what changed in each release:
+  - `v1.0.0` — original portfolio design
+  - `v2.0.0` — responsive redesign
 
 ## Run locally
 
@@ -42,6 +62,7 @@ npx serve .
 
 Then open:
 
+- v2: <http://localhost:8000/v2/>
 - v1: <http://localhost:8000/v1/>
 - original: <http://localhost:8000/HTML/>
 

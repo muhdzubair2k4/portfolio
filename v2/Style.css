@@ -472,9 +472,11 @@ div[id] {
 }
 
 .gradient-text {
+    display: inline-block;
     background: var(--gradient);
     -webkit-background-clip: text;
     background-clip: text;
+    -webkit-text-fill-color: transparent;
     color: transparent;
 }
 
@@ -489,7 +491,6 @@ div[id] {
 
 .typed-role {
     display: inline-block;
-    min-width: 11ch;
     color: var(--accent);
 }
 
@@ -1588,10 +1589,6 @@ div[id] {
 @media (max-width: 420px) {
     .brand span {
         display: none;
-    }
-
-    .typed-role {
-        min-width: 10ch;
     }
 }
 
